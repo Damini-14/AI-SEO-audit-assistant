@@ -1,0 +1,6 @@
+{
+  "name": "AI SEO Audit Assistant",
+  "description": "An intelligent SEO auditing assistant that analyzes webpages and provides actionable SEO recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
